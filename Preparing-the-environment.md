@@ -39,14 +39,59 @@ make
 sudo make install
 ```
 
+## Using the Visual Studio Code for debugging
+
+* Download the vscode at the [link](https://code.visualstudio.com/).
+* Install an extension: Cortex Debug. 
+
+   Debugging support for ARM Cortex-M Microcontrollers with the OpenOCD GDB Server.
+
+* Configuring the _Launch_ for debugging
+   + Refer to [here](https://go.microsoft.com/fwlink/?linkid=830387) for more info.
+   + Below are my configuration as an example for Tiva-C Debugging
+
+```json
+"configurations": [
+        {
+            "cwd": "${workspaceRoot}",
+            "executable": "./demo/bare_metal_gcc/blinky_prj/blinky.axf",
+            "name": "Debug Microcontroller",
+            "request": "launch",
+            "type": "cortex-debug",
+            "servertype": "openocd",
+            "configFiles": [
+                "/usr/share/openocd/scripts/board/ek-tm4c123gxl.cfg"
+            ]
+        }
+]
+```
+
 ## Create a hello-world program
+
+The source code is implemented in the repo ./wiki/preparing_environment
+
+* Compiling the hello program:
+
+```shell
+cd wiki/preparing_environment
+make build
+```
+
+* Flashing the program (binary files) to the Tiva-C board.
+
+```shell
+
+sudo lm4flash hello.axf
+```
+
+* Debugging
+
+TBD: Add an image for debugging on vscode
 
 # Reference
 
-| No. | Items                         | Links                                               | Remarks |
-|-----|-------------------------------|-----------------------------------------------------|---------|
-| 1   | Flash tool                    | https://github.com/utzig/lm4tools                   |         |
-| 2   | ARM Embedded Compiler         | https://launchpad.net/gcc-arm-embedded              |         |
-| 3   | On-Chip-Debugger (OpenOCD)    |                                                     |         |
-| 4   | Build configuration on vscode | https://code.visualstudio.com/docs/editor/debugging |         |
-| 5   |                               |                                                     |         |
+* [Flash tool](https://github.com/utzig/lm4tools)
+* [ARM Embedded Compiler](https://launchpad.net/gcc-arm-embedded)
+* [On-Chip-Debugger (OpenOCD)](http://openocd.org/)
+* [Build configuration on vscode](https://code.visualstudio.com/docs/editor/debugging)
+* [Launch configuration for Cortex Debug](https://marcelball.ca/projects/cortex-debug/cortex-debug-launch-configurations/)
