@@ -86,7 +86,7 @@ sudo lm4flash hello.axf
 
 * Debugging
 
-TBD: Add an image for debugging on vscode
+  **_TBD_**: Add an image for debugging on vscode
 
 # Reference
 
