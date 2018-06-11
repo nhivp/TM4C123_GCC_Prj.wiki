@@ -6,4 +6,4 @@
     * [Debugger](https://github.com/nhivp/TM4C123_GCC_Prj/wiki/Preparing-the-environment#debugger)
     * [Create a simple program](https://github.com/nhivp/TM4C123_GCC_Prj/wiki/Preparing-the-environment#create-a-hello-world-program)
 
-* [TBD]()
+* [Using Makefile for building]()
