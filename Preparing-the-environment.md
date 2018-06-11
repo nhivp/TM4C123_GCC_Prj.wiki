@@ -68,7 +68,7 @@ sudo make install
 
 ## Create a hello-world program
 
-The source code is implemented in the repo ./wiki/preparing_environment
+The source code is implemented in the repo [./wiki/preparing_environment](https://github.com/nhivp/TM4C123_GCC_Prj/tree/master/wiki/prepare_environment)
 
 * Compiling the hello program:
 
@@ -95,3 +95,4 @@ TBD: Add an image for debugging on vscode
 * [On-Chip-Debugger (OpenOCD)](http://openocd.org/)
 * [Build configuration on vscode](https://code.visualstudio.com/docs/editor/debugging)
 * [Launch configuration for Cortex Debug](https://marcelball.ca/projects/cortex-debug/cortex-debug-launch-configurations/)
+* [Getting Started with the TI Stellaris LaunchPad on Linux](https://www.jann.cc/2012/12/11/getting_started_with_the_ti_stellaris_launchpad_on_linux.html)
