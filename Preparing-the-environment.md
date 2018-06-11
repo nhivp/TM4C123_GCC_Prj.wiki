@@ -1,4 +1,4 @@
-# Preparing the environment
+Hi, 
 
 I'm working currently with Ubuntu 16.04 (Linux), due to that's free for all.
 Below are some tools and the way to creating a compiling environment on Linux.
