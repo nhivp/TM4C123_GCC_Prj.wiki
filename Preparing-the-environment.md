@@ -96,3 +96,8 @@ sudo lm4flash hello.axf
 * [Build configuration on vscode](https://code.visualstudio.com/docs/editor/debugging)
 * [Launch configuration for Cortex Debug](https://marcelball.ca/projects/cortex-debug/cortex-debug-launch-configurations/)
 * [Getting Started with the TI Stellaris LaunchPad on Linux](https://www.jann.cc/2012/12/11/getting_started_with_the_ti_stellaris_launchpad_on_linux.html)
+* [Writing udev rules](https://stackoverflow.com/questions/14174601/sample-udev-file-for-stellaris-launchpad) or [more details](http://www.reactivated.net/writing_udev_rules.html#ownership)
+
+## Some repo on github
+
+* [https://github.com/uctools/tiva-template](https://github.com/uctools/tiva-template)
