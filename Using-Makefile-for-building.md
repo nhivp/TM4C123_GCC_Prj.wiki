@@ -2,7 +2,7 @@
 
 1. [Basic concepts](#basic-concepts)
 2. [Rules](#rules)
-2. [Variable in Makefile](variable-in-makefile)
+2. [Variable in Makefile](#variable-in-makefile)
 
 ## Basic concepts
 
