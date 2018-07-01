@@ -50,6 +50,14 @@ A variable name must be surrounded by _$(variable_name)_ or _${variable_name}_
 
 ## Automatic Dependency Generation
 
+## include vs -include
+
+The make will build with no error message if the makefile does not exist or cannot be remade.
+```
+-include filenames...
+```
+No error occurs if the _filenames_ does exist.
+
 ## Some errors with rules
 
 * Tab character
