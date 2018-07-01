@@ -1,8 +1,10 @@
-# Introduction
+# Table of contents
 
-Refer to reference or browser on google for more details.
+1. [Basic concepts](#basic-concepts)
+2. [Rules](#rules)
+2. [Variable in Makefile](variable-in-makefile)
 
-# Basic concepts
+## Basic concepts
 
 * 'Hello, world' makefile
 
@@ -34,9 +36,21 @@ target1 target2 target3: prereq1 prereq2 prereq3
     command2
 ```
 
-### Dependency
+## Variable in Makefile
 
-### Some errors with rules
+A variable name must be surrounded by _$(variable_name)_ or _${variable_name}_
+
+## Automatic variable
+
+| variable | description             |
+|----------|-------------------------|
+| $@       | representing the target |
+| $<       | The first prerequisite  |
+| $^       | all prerequisites       |
+
+## Automatic Dependency Generation
+
+## Some errors with rules
 
 * Tab character
 ```makefile
