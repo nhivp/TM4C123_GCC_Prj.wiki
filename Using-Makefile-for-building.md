@@ -1,4 +1,55 @@
+# Introduction
 
+Refer to reference or browser on google for more details.
+
+# Basic concepts
+
+* 'Hello, world' makefile
+
+```make
+hello.o: hello.c
+    gcc hello.c -o hello.o
+```
+Above makefile script is to build a program 'hello.c' by using the GCC compiler.
+Perform the following command to build the makefile:
+```shell
+nhivp@nhipham:~/mcu/TM4C123_GCC_Prj/using_make/hello$ make
+gcc hello.c -o hello.o
+```
+Notes:
+* If no-command line targets are given, then the first target in the files is used.
+
+## Rules
+
+A rule consists of 2 parts: the target, its prerequisites and the command to perform:
+```makefile
+target: prereq1 prereq2
+    commands
+```
+
+The more complete form of a rule as follows:
+```makefile
+target1 target2 target3: prereq1 prereq2 prereq3
+    command1
+    command2
+```
+
+### Dependency
+
+### Some errors with rules
+
+* Tab character
+```makefile
+nhivp@nhipham:~/mcu/TM4C123_GCC_Prj/using_make/rules$ make
+Makefile:2: *** missing separator.  Stop.
+```
+Each command must begin with a tab character. So, you need to check the tab character at each command in the rules.
+
+* The specified target from the command is not in the makefile. For example, 
+```makefile
+nhivp@nhipham:~/mcu/TM4C123_GCC_Prj/using_make/rules$ make hi
+make: *** No rule to make target 'hi'.  Stop.
+```
 
 # Reference
 
