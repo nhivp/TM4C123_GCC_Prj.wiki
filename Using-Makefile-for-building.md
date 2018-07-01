@@ -50,6 +50,18 @@ A variable name must be surrounded by _$(variable_name)_ or _${variable_name}_
 
 ## Automatic Dependency Generation
 
+Script for generating
+```makefile
+```
+
+Apply to build
+```makefile
+```
+
+## Creating and updating libraries
+
+
+
 ## include vs -include
 
 The make will build with no error message if the makefile does not exist or cannot be remade.
